@@ -1,5 +1,6 @@
 A blank description means that the variable is not used.
 
+## Variables
 Variable Name | Description
 ------------- | -----------
 A | First number
@@ -28,3 +29,14 @@ W |
 X | 
 Y | 
 Z | 
+
+## Labels
+Label # | Description
+------- | -----------
+1 | beginning
+2 | menus getKey clock
+3 | problem setup
+4 | first answer getKey clock
+5 | second answer getKey clock
+6 | answer checker
+7 | gamer over screen
