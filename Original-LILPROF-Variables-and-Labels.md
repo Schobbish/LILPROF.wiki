@@ -1,5 +1,4 @@
 ## Variables
-
 A blank description means that the variable is not used.
 
 Variable Name | Description
