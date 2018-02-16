@@ -1,3 +1,3 @@
 Welcome to the LILPROF wiki!
 
-Since inline comments takes up a lot of space on the calculator, this wiki will hopefully explain somethings and be a reference for what variables and labels mean.
+Since comments take up a lot of space on a calculator, this wiki will hopefully explain some things and be a reference for what variables and labels mean.
