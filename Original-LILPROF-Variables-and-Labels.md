@@ -1,6 +1,7 @@
+## Variables
+
 A blank description means that the variable is not used.
 
-## Variables
 Variable Name | Description
 ------------- | -----------
 A | First number
