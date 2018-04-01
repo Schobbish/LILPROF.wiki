@@ -8,8 +8,8 @@ B | Second number
 C | getKey value
 D | Computed Answer
 E | Inputted Answer
-F | Answer timemout
-G | 
+F | Answer timeout
+G | Length of A
 H | 
 I | 
 J | 
